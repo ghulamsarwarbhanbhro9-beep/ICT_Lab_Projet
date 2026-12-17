@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Menu - IoBM Bites</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">IoBM Bites</a>
+        <span class="menu-toggle" onclick="toggleMenu()">&#9776;</span>
+        <nav>
+            <ul id="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="menu.html">Menu &#9662;</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="menu.html">Full Menu</a></li>
+                        <li><a href="deals.html">Deals & Platters</a></li>
+                    </ul>
+                </li>
+                
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h2 class="page-title">Our Complete Menu</h2>
+        <div style="max-width: 400px; margin: 0 auto 30px;">
+            <input type="text" id="search-input" onkeyup="searchMenu()" placeholder="Search dishes (e.g. Biryani, Burger, Drinks)..." style="width:100%; padding:10px; border:1px solid #ccc; border-radius:5px;">
+        </div>
+
+        <div class="grid">
+            <div class="card menu-card">
+                <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=500" alt="Biryani">
+                <h3>Chicken Sindhi Biryani</h3>
+                <p>Aromatic basmati rice layered with spicy chicken and potatoes.</p>
+                <span class="price">Rs. 450</span>
+                <button class="btn" onclick="addToCart('Chicken Sindhi Biryani', 450)">Add to Cart</button>
+            </div>
+            <div class="card menu-card">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500" alt="BBQ Platter">
+                <h3>Mixed BBQ Platter</h3>
+                <p>Chicken Tikka, Malai Boti, Seekh Kabab served with naan and chutney.</p>
+                <span class="price">Rs. 1800</span>
+                <button class="btn" onclick="addToCart('Mixed BBQ Platter', 1800)">Add to Cart</button>
+            </div>
+            <div class="card menu-card">
+                <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500" alt="Alfredo Pasta">
+                <h3>Chicken Alfredo Pasta</h3>
+                <p>Fettuccine pasta tossed in creamy parmesan garlic sauce.</p>
+                <span class="price">Rs. 950</span>
+                <button class="btn" onclick="addToCart('Chicken Alfredo Pasta', 950)">Add to Cart</button>
+            </div>
+            <div class="card menu-card">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=500" alt="Mint Margarita">
+                <h3>Fresh Mint Margarita</h3>
+                <p>Refreshing blend of fresh mint leaves, lemon juice, and crushed ice.</p>
+                <span class="price">Rs. 250</span>
+                <button class="btn" onclick="addToCart('Fresh Mint Margarita', 250)">Add to Cart</button>
+            </div>
+            <div class="card menu-card">
+                <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=500" alt="Soup">
+                <h3>Hot & Sour Soup</h3>
+                <p>Rich chicken broth with shredded chicken, vegetables, and spices.</p>
+                <span class="price">Rs. 350</span>
+                <button class="btn" onclick="addToCart('Hot & Sour Soup', 350)">Add to Cart</button>
+            </div>
+            <div class="card menu-card">
+                <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500" alt="Fries">
+                <h3>Peri Peri Loaded Fries</h3>
+                <p>Crispy fries topped with melted cheese, jalapenos, and spicy sauce.</p>
+                <span class="price">Rs. 480</span>
+                <button class="btn" onclick="addToCart('Peri Peri Loaded Fries', 480)">Add to Cart</button>
+            </div>
+            <div class="card menu-card">
+                <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500" alt="Karahi">
+                <h3>Mutton White Karahi</h3>
+                <p>Tender mutton cooked in creamy yogurt, black pepper, and green chilies.</p>
+                <span class="price">Rs. 2200</span>
+                <button class="btn" onclick="addToCart('Mutton White Karahi', 2200)">Add to Cart</button>
+            </div>
+            <div class="card menu-card">
+                <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=500" alt="Biryani">
+                <h3>Chicken Dum Biryani</h3>
+                <p>Traditional spicy biryani served with raita and fresh salad.</p>
+                <span class="price">Rs. 550</span>
+                <button class="btn" onclick="addToCart('Chicken Dum Biryani', 450)">Add to Cart</button>
+            </div>
+            <div class="card menu-card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Pizza">
+                <h3>Chicken Fajita Pizza (Large)</h3>
+                <p>Loaded with marinated chicken, capsicum, onions, and mozzarella cheese.</p>
+                <span class="price">Rs. 1650</span>
+                <button class="btn" onclick="addToCart('Chicken Fajita Pizza', 1650)">Add to Cart</button>
+            </div>
+            <div class="card menu-card">
+                <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=500" alt="Steak">
+                <h3>Grilled Tarragon Chicken Steak</h3>
+                <p>Served with mashed potatoes, sauteed vegetables, and creamy herb sauce.</p>
+                <span class="price">Rs. 1350</span>
+                <button class="btn" onclick="addToCart('Tarragon Chicken Steak', 1350)">Add to Cart</button>
+            </div>
+            <div class="card menu-card">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500" alt="Lava Cake">
+                <h3>Molten Chocolate Lava Cake</h3>
+                <p>Gooey chocolate center served warm with a scoop of vanilla ice cream.</p>
+                <span class="price">Rs. 550</span>
+                <button class="btn" onclick="addToCart('Molten Lava Cake', 550)">Add to Cart</button>
+            </div>
+            <div class="card menu-card">
+                <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500" alt="Gulab Jamun">
+                <h3>Hot Gulab Jamun (4 Pcs)</h3>
+                <p>Soft milk-solid dumplings soaked in rose-flavored sugar syrup.</p>
+                <span class="price">Rs. 300</span>
+                <button class="btn" onclick="addToCart('Hot Gulab Jamun', 300)">Add to Cart</button>
+            </div>
+            <div class="card menu-card">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=500" alt="Mint Margarita">
+                <h3>Fresh Mint Margarita</h3>
+                <p>Chilled lime and fresh mint blended with crushed ice.</p>
+                <span class="price">Rs. 250</span>
+                <button class="btn" onclick="addToCart('Fresh Mint Margarita', 250)">Add to Cart</button>
+            </div>
+            <div class="card menu-card">
+                <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=500" alt="Oreo Shake">
+                <h3>Oreo Chocolate Shake</h3>
+                <p>Thick vanilla ice cream shake blended with crushed Oreo cookies.</p>
+                <span class="price">Rs. 420</span>
+                <button class="btn" onclick="addToCart('Oreo Chocolate Shake', 420)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-bottom">&copy; 2026 IoBM Bites. All Rights Reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Reviews - IoBM Bites</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">IoBM Bites</a>
+        <span class="menu-toggle" onclick="toggleMenu()">&#9776;</span>
+        <nav>
+            <ul id="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h2 class="page-title">What Our Customers Say</h2>
+        <div class="grid" id="reviews-list" style="margin-bottom: 40px;">
+            <div class="card" style="padding:20px; text-align:left;">
+                <h3>Hamza Ali ★★★★★</h3>
+                <p>Best Chicken Karahi and BBQ platter in town! Family ambiance is very peaceful.</p>
+            </div>
+            <div class="card" style="padding:20px; text-align:left;">
+                <h3>Sara Siddiqui ★★★★★</h3>
+                <p>Fast delivery and hot food. Their Molten Lava Cake is a must-try!</p>
+            </div>
+        </div>
+
+        <div class="form-box">
+            <h3>Write a Review</h3><br>
+            <form onsubmit="addReview(event)">
+                <div class="form-group">
+                    <label>Your Name:</label>
+                    <input type="text" id="rev-name" placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label>Your Feedback:</label>
+                    <textarea id="rev-text" rows="3" placeholder="Share your experience..."></textarea>
+                </div>
+                <button type="submit" class="btn" style="width:100%;">Submit Review</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-bottom">&copy; 2026 IoBM Bites Restaurant. All Rights Reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

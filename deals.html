@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deals & Platters - IoBM Bites</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">IoBM Bites</a>
+        <span class="menu-toggle" onclick="toggleMenu()">&#9776;</span>
+        <nav>
+            <ul id="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Full Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h2 class="page-title">Special Deals & Student Platters</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500" alt="Family Feast">
+                <h3>Mega Students Feast (4 Persons)</h3>
+                <p>1 Full Chicken Karahi, 4 Seekh Kababs, 6 Naan, 1.5L Drink & Raita.</p>
+                <span class="price">Rs. 2800</span>
+                <button class="btn" onclick="addToCart('Mega Family Feast', 2800)">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Student Deal">
+                <h3>Student Burger Combo</h3>
+                <p>2 Crispy Zinger Burgers, 1 Regular Fries & 2 Soft Drinks.</p>
+                <span class="price">Rs. 1100</span>
+                <button class="btn" onclick="addToCart('Student Burger Combo', 1100)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-bottom">&copy; 2026 IoBM Bites Restaurant. All Rights Reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
